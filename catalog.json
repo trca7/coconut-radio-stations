@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 2026100219,
+  "revision": 2026100609,
   "myStationID": "2C424408-0836-55B4-AF41-90E65BC4A09F",
   "categories": [
     {
@@ -167,7 +167,8 @@
       "language": null,
       "artwork": "logo-78525119-ac0",
       "city": null,
-      "genre": "Reggae"
+      "genre": "Reggae",
+      "timeZone": "America/Jamaica"
     },
     {
       "id": "20164ED9-C400-4AA1-8E73-EBB8DD5D8401",
@@ -183,7 +184,8 @@
       "language": "english",
       "artwork": null,
       "city": null,
-      "genre": "Variety"
+      "genre": "Variety",
+      "timeZone": "America/Jamaica"
     },
     {
       "id": "A71B4957-E7D9-4D22-89FD-08D1311C12F8",
@@ -197,7 +199,8 @@
       "language": "english",
       "artwork": null,
       "city": null,
-      "genre": "Caribbean Hits"
+      "genre": "Caribbean Hits",
+      "timeZone": "America/Barbados"
     },
     {
       "id": "98920FEE-500C-49C8-A973-FF4179967F50",
@@ -211,7 +214,8 @@
       "language": null,
       "artwork": "logo-98920fee-500",
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "America/Havana"
     },
     {
       "id": "F288200C-0093-4A5F-8AAC-9E043879B7D9",
@@ -227,7 +231,8 @@
       "language": "american english",
       "artwork": null,
       "city": null,
-      "genre": "Gospel"
+      "genre": "Gospel",
+      "timeZone": "America/Port-au-Prince"
     },
     {
       "id": "701106B9-59E3-11EA-BE63-52543BE04C81",
@@ -241,7 +246,8 @@
       "language": "english",
       "artwork": "logo-701106b9-59e",
       "city": "San Francisco, CA",
-      "genre": "Reggae"
+      "genre": "Reggae",
+      "timeZone": "America/Los_Angeles"
     },
     {
       "id": "1C7B2753-6600-491C-9534-00CCC43D3471",
@@ -255,7 +261,8 @@
       "language": "english",
       "artwork": null,
       "city": null,
-      "genre": "Soca"
+      "genre": "Soca",
+      "timeZone": "America/Port_of_Spain"
     },
     {
       "id": "31384B28-8B42-4838-AA46-B8F57E570603",
@@ -269,7 +276,8 @@
       "language": "english",
       "artwork": "logo-31384b28-8b4",
       "city": null,
-      "genre": "Soca"
+      "genre": "Soca",
+      "timeZone": "America/Port_of_Spain"
     },
     {
       "id": "3B76E46F-66E0-4694-9627-9ED8BDC9D25E",
@@ -283,7 +291,8 @@
       "language": "english",
       "artwork": "logo-3b76e46f-66e",
       "city": null,
-      "genre": "Soca"
+      "genre": "Soca",
+      "timeZone": "America/Port_of_Spain"
     },
     {
       "id": "8FB9C164-D194-11E9-A861-52543BE04C81",
@@ -297,7 +306,8 @@
       "language": null,
       "artwork": "logo-8fb9c164-d19",
       "city": null,
-      "genre": "Variety"
+      "genre": "Variety",
+      "timeZone": "America/Martinique"
     },
     {
       "id": "FB524C25-2794-4E57-9E9D-5569BAC6F906",
@@ -311,7 +321,8 @@
       "language": null,
       "artwork": "logo-fb524c25-279",
       "city": null,
-      "genre": "Zouk"
+      "genre": "Zouk",
+      "timeZone": "America/Martinique"
     },
     {
       "id": "7E9E4C3F-9692-4C62-AF52-6437AD9CBBC1",
@@ -325,7 +336,8 @@
       "language": "creole",
       "artwork": "logo-7e9e4c3f-969",
       "city": null,
-      "genre": "Kompa"
+      "genre": "Kompa",
+      "timeZone": "America/Guadeloupe"
     },
     {
       "id": "BA41C7A6-D193-11E9-A861-52543BE04C81",
@@ -339,7 +351,8 @@
       "language": null,
       "artwork": "logo-ba41c7a6-d19",
       "city": null,
-      "genre": "Variety"
+      "genre": "Variety",
+      "timeZone": "America/Guadeloupe"
     },
     {
       "id": "960EBCF5-0601-11E8-AE97-52543BE04C81",
@@ -353,7 +366,8 @@
       "language": "french",
       "artwork": "logo-960ebcf5-060",
       "city": null,
-      "genre": "Reggae"
+      "genre": "Reggae",
+      "timeZone": "Europe/Paris"
     },
     {
       "id": "4BA828BB-EC19-4285-B46D-1A534CDDD8A9",
@@ -367,7 +381,8 @@
       "language": "french",
       "artwork": null,
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Africa/Dakar"
     },
     {
       "id": "2A1973EA-2E51-40C4-B379-36CAC2464AD7",
@@ -383,7 +398,8 @@
       "language": "french",
       "artwork": "logo-2a1973ea-2e5",
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Africa/Dakar"
     },
     {
       "id": "6ED6FE06-5A9A-4E95-BC35-8E92F1441CFD",
@@ -399,7 +415,8 @@
       "language": "french",
       "artwork": null,
       "city": null,
-      "genre": "Variety"
+      "genre": "Variety",
+      "timeZone": "Africa/Dakar"
     },
     {
       "id": "AAA5F838-2DEA-4E70-8D03-B536265BDBFC",
@@ -413,7 +430,8 @@
       "language": "french",
       "artwork": "logo-aaa5f838-2de",
       "city": null,
-      "genre": "Afropop"
+      "genre": "Afropop",
+      "timeZone": "Africa/Dakar"
     },
     {
       "id": "0E3D65A4-98A9-43A1-81A8-05647C85D886",
@@ -427,7 +445,8 @@
       "language": "french",
       "artwork": "logo-0e3d65a4-98a",
       "city": null,
-      "genre": "Afropop"
+      "genre": "Afropop",
+      "timeZone": "Africa/Dakar"
     },
     {
       "id": "86F7ED41-909A-4CF6-B147-E6FE3102328E",
@@ -443,7 +462,8 @@
       "language": "french",
       "artwork": null,
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Africa/Dakar"
     },
     {
       "id": "118A5501-B15D-4FB3-B010-FD0E4FFDA525",
@@ -459,7 +479,8 @@
       "language": "fulani",
       "artwork": null,
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Africa/Dakar"
     },
     {
       "id": "1F066F01-284D-41FD-8073-D19449ECF2C5",
@@ -473,7 +494,8 @@
       "language": "english",
       "artwork": "logo-1f066f01-284",
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Africa/Accra"
     },
     {
       "id": "215DBB51-B2AC-4A32-86DC-6C75A4DA07D5",
@@ -487,7 +509,8 @@
       "language": "english",
       "artwork": "logo-215dbb51-b2a",
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Africa/Accra"
     },
     {
       "id": "CE8350CC-19AA-479F-886D-A5260816469B",
@@ -503,7 +526,8 @@
       "language": "akan",
       "artwork": null,
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Africa/Accra"
     },
     {
       "id": "A3C93CA9-9891-4249-A805-D622DADEED21",
@@ -519,7 +543,8 @@
       "language": null,
       "artwork": "logo-a3c93ca9-989",
       "city": null,
-      "genre": "Afropop"
+      "genre": "Afropop",
+      "timeZone": "Africa/Lagos"
     },
     {
       "id": "1DFCC339-6292-4BF1-8B21-5C4A099ECD7E",
@@ -535,7 +560,8 @@
       "language": null,
       "artwork": "logo-1dfcc339-629",
       "city": null,
-      "genre": "Variety"
+      "genre": "Variety",
+      "timeZone": "Africa/Lagos"
     },
     {
       "id": "36D4A771-6A91-454D-A6E4-D55667AA6DD4",
@@ -551,7 +577,8 @@
       "language": null,
       "artwork": "logo-36d4a771-6a9",
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Africa/Lagos"
     },
     {
       "id": "A0D534AD-4446-4A5E-BF03-B5B16AD49223",
@@ -567,7 +594,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Africa/Bamako"
     },
     {
       "id": "666D0D87-F0FB-4B3B-8842-9753B817E3FD",
@@ -583,7 +611,8 @@
       "language": "french",
       "artwork": null,
       "city": null,
-      "genre": "Variety"
+      "genre": "Variety",
+      "timeZone": "Africa/Porto-Novo"
     },
     {
       "id": "4520E100-0609-11EA-AFD6-52543BE04C81",
@@ -597,7 +626,8 @@
       "language": "english",
       "artwork": "logo-4520e100-060",
       "city": null,
-      "genre": "Adult Contemporary"
+      "genre": "Adult Contemporary",
+      "timeZone": "Africa/Johannesburg"
     },
     {
       "id": "69554E68-F8F1-498B-B845-47C62484C0AE",
@@ -611,7 +641,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Hip-Hop & R&B"
+      "genre": "Hip-Hop & R&B",
+      "timeZone": "Africa/Johannesburg"
     },
     {
       "id": "9614225B-0601-11E8-AE97-52543BE04C81",
@@ -625,7 +656,8 @@
       "language": "english",
       "artwork": "logo-9614225b-060",
       "city": null,
-      "genre": "Adult Contemporary"
+      "genre": "Adult Contemporary",
+      "timeZone": "Africa/Johannesburg"
     },
     {
       "id": "AC81DF15-039C-43DF-B944-7462426B9DB5",
@@ -639,7 +671,8 @@
       "language": null,
       "artwork": "logo-ac81df15-039",
       "city": null,
-      "genre": "Variety"
+      "genre": "Variety",
+      "timeZone": "Africa/Johannesburg"
     },
     {
       "id": "0C5A3D4F-ECD6-430E-BCF4-F51FF1B13D1C",
@@ -653,7 +686,8 @@
       "language": null,
       "artwork": "logo-0c5a3d4f-ecd",
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Africa/Johannesburg"
     },
     {
       "id": "7881D719-BAE9-407D-912C-F75174C43403",
@@ -667,7 +701,8 @@
       "language": null,
       "artwork": "logo-7881d719-bae",
       "city": null,
-      "genre": "Adult Contemporary"
+      "genre": "Adult Contemporary",
+      "timeZone": "Africa/Johannesburg"
     },
     {
       "id": "BED37AD7-1542-4455-96EA-6B7608C7BC8F",
@@ -683,7 +718,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Amapiano"
+      "genre": "Amapiano",
+      "timeZone": "Africa/Johannesburg"
     },
     {
       "id": "5C38F647-53C0-4D59-95C8-2C3034953BC4",
@@ -697,7 +733,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Classic Rock"
+      "genre": "Classic Rock",
+      "timeZone": "Africa/Johannesburg"
     },
     {
       "id": "21A282BE-44F4-4B8E-AAE9-B4C2041AF4A5",
@@ -711,7 +748,8 @@
       "language": "english",
       "artwork": "logo-21a282be-44f",
       "city": "Paradise, CA",
-      "genre": "World Music"
+      "genre": "World Music",
+      "timeZone": "America/Los_Angeles"
     },
     {
       "id": "D61E880E-E8F0-11E9-A96C-52543BE04C81",
@@ -725,7 +763,8 @@
       "language": "english",
       "artwork": "logo-d61e880e-e8f",
       "city": "Paradise, CA",
-      "genre": "Eclectic"
+      "genre": "Eclectic",
+      "timeZone": "America/Los_Angeles"
     },
     {
       "id": "E796D05E-F71B-11E9-BBF2-52543BE04C81",
@@ -739,7 +778,8 @@
       "language": "english",
       "artwork": "logo-e796d05e-f71",
       "city": "Paradise, CA",
-      "genre": "Chill"
+      "genre": "Chill",
+      "timeZone": "America/Los_Angeles"
     },
     {
       "id": "932EB148-E6F6-11E9-A96C-52543BE04C81",
@@ -753,7 +793,8 @@
       "language": "french",
       "artwork": null,
       "city": null,
-      "genre": "Eclectic"
+      "genre": "Eclectic",
+      "timeZone": "Europe/Paris"
     },
     {
       "id": "84764BDA-EB7E-11E9-A96C-52543BE04C81",
@@ -768,7 +809,8 @@
       "language": "french",
       "artwork": null,
       "city": null,
-      "genre": "Reggae"
+      "genre": "Reggae",
+      "timeZone": "Europe/Paris"
     },
     {
       "id": "963FB390-0601-11E8-AE97-52543BE04C81",
@@ -782,7 +824,8 @@
       "language": "french",
       "artwork": null,
       "city": null,
-      "genre": "Eclectic"
+      "genre": "Eclectic",
+      "timeZone": "Europe/Paris"
     },
     {
       "id": "42C0308B-908D-4243-92E5-05D658ECB781",
@@ -796,7 +839,8 @@
       "language": "english",
       "artwork": "logo-42c0308b-908",
       "city": "Seattle, WA",
-      "genre": "Eclectic"
+      "genre": "Eclectic",
+      "timeZone": "America/Los_Angeles"
     },
     {
       "id": "7ADA8A81-5AE1-418C-8F18-51D2F38D86A4",
@@ -811,7 +855,8 @@
       "language": "brazilian portuguese",
       "artwork": null,
       "city": null,
-      "genre": "Bossa Nova"
+      "genre": "Bossa Nova",
+      "timeZone": null
     },
     {
       "id": "9614F116-0601-11E8-AE97-52543BE04C81",
@@ -825,7 +870,8 @@
       "language": "english",
       "artwork": "logo-9614f116-060",
       "city": "San Francisco, CA",
-      "genre": "World Music"
+      "genre": "World Music",
+      "timeZone": "America/Los_Angeles"
     },
     {
       "id": "E04A46BC-426B-4E32-BCC1-1C921901A826",
@@ -839,7 +885,8 @@
       "language": null,
       "artwork": "logo-e04a46bc-426",
       "city": "New Orleans, LA",
-      "genre": "Jazz"
+      "genre": "Jazz",
+      "timeZone": "America/Chicago"
     },
     {
       "id": "CE61ECB3-CF9F-4991-B860-32047DEF71ED",
@@ -853,7 +900,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Jazz"
+      "genre": "Jazz",
+      "timeZone": "Europe/Paris"
     },
     {
       "id": "98ADECF7-2683-4408-9BE7-02D3F9098EB8",
@@ -867,7 +915,8 @@
       "language": "english",
       "artwork": "logo-98adecf7-268",
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Europe/London"
     },
     {
       "id": "960C2914-0601-11E8-AE97-52543BE04C81",
@@ -881,7 +930,8 @@
       "language": "french",
       "artwork": null,
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Europe/Paris"
     },
     {
       "id": "960C68F8-0601-11E8-AE97-52543BE04C81",
@@ -895,7 +945,8 @@
       "language": "french",
       "artwork": null,
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Europe/Paris"
     },
     {
       "id": "31074F8A-E6F4-11E9-A96C-52543BE04C81",
@@ -909,7 +960,8 @@
       "language": "french",
       "artwork": "logo-31074f8a-e6f",
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Europe/Paris"
     },
     {
       "id": "7BA4C184-FC2B-11E9-BBF2-52543BE04C81",
@@ -923,7 +975,8 @@
       "language": "english",
       "artwork": "logo-7ba4c184-fc2",
       "city": "Washington, DC",
-      "genre": "Public Radio"
+      "genre": "Public Radio",
+      "timeZone": "America/New_York"
     },
     {
       "id": "33178054-56CD-449C-8CF7-412CC7BE936A",
@@ -939,7 +992,8 @@
       "language": "english",
       "artwork": "logo-33178054-56c",
       "city": "Atlanta, GA",
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "America/New_York"
     },
     {
       "id": "9A8F2D50-FCA3-4D7C-99EE-C5E0E97F4D1B",
@@ -953,7 +1007,8 @@
       "language": "english",
       "artwork": "logo-9a8f2d50-fca",
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Europe/London"
     },
     {
       "id": "98137C2D-CE68-4E33-8CB7-DDF3692ECC9D",
@@ -967,7 +1022,8 @@
       "language": "english",
       "artwork": "logo-98137c2d-ce6",
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Europe/London"
     },
     {
       "id": "D5EF3DE2-CDC3-478B-8582-E42BC1773864",
@@ -981,7 +1037,8 @@
       "language": "english",
       "artwork": null,
       "city": null,
-      "genre": "Chill"
+      "genre": "Chill",
+      "timeZone": "Europe/Zurich"
     },
     {
       "id": "010F3354-93AD-487E-8BB3-D84C0B2A9414",
@@ -997,7 +1054,8 @@
       "language": "english",
       "artwork": "logo-010f3354-93a",
       "city": "West Palm Beach, FL",
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "America/New_York"
     },
     {
       "id": "3DBAB52F-59D9-5F7B-9014-F219C8737C12",
@@ -1011,7 +1069,8 @@
       "language": "arabic",
       "artwork": null,
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "Africa/Nouakchott"
     },
     {
       "id": "2C424408-0836-55B4-AF41-90E65BC4A09F",
@@ -1025,7 +1084,8 @@
       "language": "english",
       "artwork": null,
       "city": "Key West, FL",
-      "genre": "Tropical"
+      "genre": "Tropical",
+      "timeZone": "America/New_York"
     },
     {
       "id": "A49C2864-C135-5154-A088-1F6B103B0DA5",
@@ -1039,7 +1099,8 @@
       "language": "english",
       "artwork": "logo-oyster",
       "city": "Apalachicola, FL",
-      "genre": "Trop Rock"
+      "genre": "Trop Rock",
+      "timeZone": "America/New_York"
     },
     {
       "id": "B1A8EF67-10D0-5390-8E55-7A0B5E0FE41F",
@@ -1054,7 +1115,8 @@
       "language": "english",
       "artwork": "logo-wvfs",
       "city": "Tallahassee, FL",
-      "genre": "College Radio"
+      "genre": "College Radio",
+      "timeZone": "America/New_York"
     },
     {
       "id": "1AF4FCD2-4522-575C-88BB-EB445B4BF217",
@@ -1068,7 +1130,8 @@
       "language": "english",
       "artwork": "logo-wmnf",
       "city": "Tampa, FL",
-      "genre": "Eclectic"
+      "genre": "Eclectic",
+      "timeZone": "America/New_York"
     },
     {
       "id": "F94415E8-1B2D-5C91-B1C3-94A886E7748E",
@@ -1084,7 +1147,8 @@
       "language": "english",
       "artwork": "logo-wusf",
       "city": "Tampa, FL",
-      "genre": "Public Radio"
+      "genre": "Public Radio",
+      "timeZone": "America/New_York"
     },
     {
       "id": "9DD557F8-3312-501B-82E8-5D683835F93C",
@@ -1100,7 +1164,8 @@
       "language": "english",
       "artwork": "logo-wwno",
       "city": "New Orleans, LA",
-      "genre": "Public Radio"
+      "genre": "Public Radio",
+      "timeZone": "America/Chicago"
     },
     {
       "id": "1978C3F8-E7CE-5825-9112-16014046DB4C",
@@ -1114,7 +1179,8 @@
       "language": "english",
       "artwork": "logo-wwnojazz",
       "city": "New Orleans, LA",
-      "genre": "Jazz"
+      "genre": "Jazz",
+      "timeZone": "America/Chicago"
     },
     {
       "id": "1969DA2A-51D9-525E-8106-FB7D5D454FC1",
@@ -1129,7 +1195,8 @@
       "language": "english",
       "artwork": "logo-wtul",
       "city": "New Orleans, LA",
-      "genre": "College Radio"
+      "genre": "College Radio",
+      "timeZone": "America/Chicago"
     },
     {
       "id": "12FD5075-394F-5AA1-AC7E-BCAABACC4A93",
@@ -1143,7 +1210,8 @@
       "language": "english",
       "artwork": "logo-jazz24",
       "city": "Seattle, WA",
-      "genre": "Jazz"
+      "genre": "Jazz",
+      "timeZone": "America/Los_Angeles"
     },
     {
       "id": "248BF9BD-5D53-51D1-A7EF-5C94BA55AC89",
@@ -1157,7 +1225,8 @@
       "language": "english",
       "artwork": "logo-wbgo",
       "city": "Newark, NJ",
-      "genre": "Jazz"
+      "genre": "Jazz",
+      "timeZone": "America/New_York"
     },
     {
       "id": "34D15495-395A-521D-8952-AE0CC95F25AB",
@@ -1171,7 +1240,8 @@
       "language": "english",
       "artwork": "logo-kcrw-e24",
       "city": "Santa Monica, CA",
-      "genre": "Eclectic"
+      "genre": "Eclectic",
+      "timeZone": "America/Los_Angeles"
     },
     {
       "id": "91AB0458-F530-5DCF-AFE8-3F637FD702C0",
@@ -1185,7 +1255,8 @@
       "language": "english",
       "artwork": "logo-wxpn",
       "city": "Philadelphia, PA",
-      "genre": "Eclectic"
+      "genre": "Eclectic",
+      "timeZone": "America/New_York"
     },
     {
       "id": "351270BF-B84C-5CAD-A267-D7C05BBFAEFD",
@@ -1199,7 +1270,8 @@
       "language": "english",
       "artwork": null,
       "city": "Austin, TX",
-      "genre": "Eclectic"
+      "genre": "Eclectic",
+      "timeZone": "America/Chicago"
     },
     {
       "id": "127A4B03-F278-5668-82C3-62CF3CE8C275",
@@ -1213,7 +1285,8 @@
       "language": "english",
       "artwork": null,
       "city": "Jersey City, NJ",
-      "genre": "Eclectic"
+      "genre": "Eclectic",
+      "timeZone": "America/New_York"
     },
     {
       "id": "97667BAC-538A-5EC0-A6B5-0F1EEC429D58",
@@ -1227,7 +1300,8 @@
       "language": "english",
       "artwork": null,
       "city": "Princeton, NJ",
-      "genre": "College Radio"
+      "genre": "College Radio",
+      "timeZone": "America/New_York"
     },
     {
       "id": "F2850D3A-F440-545F-99FD-89FA57BB371B",
@@ -1241,7 +1315,8 @@
       "language": "english",
       "artwork": "logo-kxlu",
       "city": "Los Angeles, CA",
-      "genre": "College Radio"
+      "genre": "College Radio",
+      "timeZone": "America/Los_Angeles"
     },
     {
       "id": "CE9A3B8B-9456-5B8B-9BA5-1585548F3D4A",
@@ -1257,7 +1332,8 @@
       "language": "english",
       "artwork": "logo-wfsu889",
       "city": "Tallahassee, FL",
-      "genre": "Public Radio"
+      "genre": "Public Radio",
+      "timeZone": "America/New_York"
     },
     {
       "id": "9EAC5F9A-0D43-5E21-99E8-2FCF06F45C30",
@@ -1271,7 +1347,8 @@
       "language": "english",
       "artwork": "logo-wfsu915",
       "city": "Tallahassee, FL",
-      "genre": "Classical"
+      "genre": "Classical",
+      "timeZone": "America/New_York"
     },
     {
       "id": "D5C20142-548A-50FC-8466-9D98F9C0AC7A",
@@ -1285,7 +1362,8 @@
       "language": "english",
       "artwork": null,
       "city": "Monrovia",
-      "genre": "Hits"
+      "genre": "Hits",
+      "timeZone": "Africa/Monrovia"
     },
     {
       "id": "E52EBCB9-D85F-5C42-90D6-CECB40187740",
@@ -1301,7 +1379,8 @@
       "language": "english",
       "artwork": null,
       "city": "Monrovia",
-      "genre": "Variety"
+      "genre": "Variety",
+      "timeZone": "Africa/Monrovia"
     },
     {
       "id": "7C248BF3-3610-5F04-8049-689CCED0D334",
@@ -1317,7 +1396,8 @@
       "language": "english",
       "artwork": null,
       "city": null,
-      "genre": "Variety"
+      "genre": "Variety",
+      "timeZone": "Africa/Monrovia"
     },
     {
       "id": "C40A1F5D-0B2D-561D-AA6C-B62B7C4BA3DD",
@@ -1331,7 +1411,8 @@
       "language": "english",
       "artwork": null,
       "city": "Freetown",
-      "genre": "News & Music"
+      "genre": "News & Music",
+      "timeZone": "Africa/Freetown"
     },
     {
       "id": "C5755257-2998-5A6A-AA84-8FB4812EB9C7",
@@ -1345,7 +1426,8 @@
       "language": "english",
       "artwork": null,
       "city": null,
-      "genre": "African Music"
+      "genre": "African Music",
+      "timeZone": "Africa/Freetown"
     },
     {
       "id": "AEA5C13F-EC71-59EF-AF31-D0DF32FE2E01",
@@ -1361,7 +1443,8 @@
       "language": "english",
       "artwork": null,
       "city": "Freetown",
-      "genre": "Variety"
+      "genre": "Variety",
+      "timeZone": "Africa/Freetown"
     },
     {
       "id": "242AE9DA-3BA2-5A62-8155-CD0871C8FB77",
@@ -1375,7 +1458,8 @@
       "language": "english",
       "artwork": null,
       "city": null,
-      "genre": "Community"
+      "genre": "Community",
+      "timeZone": "Africa/Freetown"
     },
     {
       "id": "0B9B5ACA-8730-5F95-82C7-575208FEA004",
@@ -1389,7 +1473,8 @@
       "language": "english",
       "artwork": null,
       "city": null,
-      "genre": "Variety"
+      "genre": "Variety",
+      "timeZone": "Africa/Banjul"
     },
     {
       "id": "9C12BE6B-DD78-5F74-A332-B4E2291143BF",
@@ -1403,7 +1488,8 @@
       "language": "french",
       "artwork": null,
       "city": "Abidjan",
-      "genre": "Hits & Oldies"
+      "genre": "Hits & Oldies",
+      "timeZone": "Africa/Abidjan"
     },
     {
       "id": "EEF9A6C2-EB86-5D24-B507-375DE038249B",
@@ -1417,7 +1503,8 @@
       "language": "french",
       "artwork": null,
       "city": "Abidjan",
-      "genre": "News & African Music"
+      "genre": "News & African Music",
+      "timeZone": "Africa/Abidjan"
     },
     {
       "id": "E5474D70-686C-5FE7-B953-20D76CFDC39E",
@@ -1431,7 +1518,8 @@
       "language": "french",
       "artwork": null,
       "city": "Abidjan",
-      "genre": "Afro-pop"
+      "genre": "Afro-pop",
+      "timeZone": "Africa/Abidjan"
     },
     {
       "id": "AAA0003E-968D-5942-BAC5-4B6438BD74BC",
@@ -1445,7 +1533,8 @@
       "language": "french",
       "artwork": null,
       "city": null,
-      "genre": "African Music"
+      "genre": "African Music",
+      "timeZone": "Africa/Abidjan"
     },
     {
       "id": "F13F1008-20FB-57F8-BE98-6C0946F359F5",
@@ -1459,7 +1548,8 @@
       "language": "french",
       "artwork": null,
       "city": "Abidjan",
-      "genre": "Hip-Hop"
+      "genre": "Hip-Hop",
+      "timeZone": "Africa/Abidjan"
     },
     {
       "id": "8985F453-A7DD-5FF5-A2D0-934035C1DA62",
@@ -1473,7 +1563,8 @@
       "language": "french",
       "artwork": null,
       "city": null,
-      "genre": "Afro-pop"
+      "genre": "Afro-pop",
+      "timeZone": "Africa/Abidjan"
     },
     {
       "id": "774A2EAF-D1BF-53F8-82B1-9BDADEF2518E",
@@ -1487,7 +1578,8 @@
       "language": "english",
       "artwork": "logo-774a2eaf-d1b",
       "city": null,
-      "genre": "Classic Country"
+      "genre": "Classic Country",
+      "timeZone": null
     },
     {
       "id": "A1ABB875-49E1-5BFC-9EE7-CFF3FCD535BA",
@@ -1503,7 +1595,8 @@
       "language": "english",
       "artwork": "logo-a1abb875-49e",
       "city": "Nashville, TN",
-      "genre": "Classic Country"
+      "genre": "Classic Country",
+      "timeZone": "America/Chicago"
     },
     {
       "id": "3EAE84EF-13BE-5392-925B-7EC470FC9A88",
@@ -1519,7 +1612,8 @@
       "language": "english",
       "artwork": null,
       "city": null,
-      "genre": "Classic Country"
+      "genre": "Classic Country",
+      "timeZone": null
     },
     {
       "id": "BEE971A2-889B-5E90-BFD3-268536D2C7D2",
@@ -1535,7 +1629,8 @@
       "language": "english",
       "artwork": null,
       "city": null,
-      "genre": "Classic Country"
+      "genre": "Classic Country",
+      "timeZone": null
     },
     {
       "id": "A730E3BB-E3CD-5923-B86D-F2D623D0F175",
@@ -1549,7 +1644,8 @@
       "language": "english",
       "artwork": "logo-a730e3bb-e3c",
       "city": null,
-      "genre": "Classic Country"
+      "genre": "Classic Country",
+      "timeZone": null
     },
     {
       "id": "A9041120-BF83-5B40-BC21-84DED051E4D2",
@@ -1563,7 +1659,8 @@
       "language": "english",
       "artwork": null,
       "city": null,
-      "genre": "Classic Country"
+      "genre": "Classic Country",
+      "timeZone": null
     },
     {
       "id": "E21CB90A-1DAF-5B9C-8433-6E14AA7AE2AD",
@@ -1577,7 +1674,8 @@
       "language": "english",
       "artwork": null,
       "city": "State College, PA",
-      "genre": "Classic Country"
+      "genre": "Classic Country",
+      "timeZone": "America/New_York"
     },
     {
       "id": "671A8879-D91D-5186-9082-805A1C5A9C6B",
@@ -1591,7 +1689,8 @@
       "language": "english",
       "artwork": null,
       "city": null,
-      "genre": "Outlaw Country"
+      "genre": "Outlaw Country",
+      "timeZone": null
     },
     {
       "id": "7D908CCD-FF9F-53AB-8824-3668EB04354A",
@@ -1605,7 +1704,8 @@
       "language": "english",
       "artwork": null,
       "city": null,
-      "genre": "Johnny Cash"
+      "genre": "Johnny Cash",
+      "timeZone": null
     },
     {
       "id": "1C4033C4-BF0E-548B-8DA4-E6FC80D39808",
@@ -1619,7 +1719,8 @@
       "language": "english",
       "artwork": null,
       "city": null,
-      "genre": "Dolly Parton"
+      "genre": "Dolly Parton",
+      "timeZone": null
     },
     {
       "id": "182EAF78-2209-5A58-8D4B-2DCC041F9C10",
@@ -1633,7 +1734,8 @@
       "language": "english",
       "artwork": null,
       "city": null,
-      "genre": "Willie Nelson"
+      "genre": "Willie Nelson",
+      "timeZone": null
     },
     {
       "id": "3D522199-C5A6-53F3-A630-AABDE0FCEE31",
@@ -1647,7 +1749,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "Hà Nội",
-      "genre": "News"
+      "genre": "News",
+      "timeZone": "Asia/Ho_Chi_Minh"
     },
     {
       "id": "D48AB18A-651C-550F-B434-473A22BD10F4",
@@ -1661,7 +1764,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "Hà Nội",
-      "genre": "Culture & Education"
+      "genre": "Culture & Education",
+      "timeZone": "Asia/Ho_Chi_Minh"
     },
     {
       "id": "621AAF01-8E84-50EE-971D-848404FB2A5C",
@@ -1675,7 +1779,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "Hà Nội",
-      "genre": "Music"
+      "genre": "Music",
+      "timeZone": "Asia/Ho_Chi_Minh"
     },
     {
       "id": "64541B4F-7077-5F54-8089-813459C380D0",
@@ -1689,7 +1794,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "TP. Hồ Chí Minh",
-      "genre": "Traffic & Music"
+      "genre": "Traffic & Music",
+      "timeZone": "Asia/Ho_Chi_Minh"
     },
     {
       "id": "B30457D2-049B-53FD-B9BB-C3D480EAA112",
@@ -1703,7 +1809,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "Hà Nội",
-      "genre": "Traffic & Music"
+      "genre": "Traffic & Music",
+      "timeZone": "Asia/Ho_Chi_Minh"
     },
     {
       "id": "B90011B8-1612-5432-BAC6-DDFFCE6AEDA6",
@@ -1717,7 +1824,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "Hà Nội",
-      "genre": "News & Music"
+      "genre": "News & Music",
+      "timeZone": "Asia/Ho_Chi_Minh"
     },
     {
       "id": "34275722-E16E-59A3-AE3B-B7E522A3DAF1",
@@ -1731,7 +1839,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "Hà Nội",
-      "genre": "Music"
+      "genre": "Music",
+      "timeZone": "Asia/Ho_Chi_Minh"
     },
     {
       "id": "4B94B63D-7A05-5204-85AC-BACEC68C1601",
@@ -1745,7 +1854,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "Hải Phòng",
-      "genre": "News & Music"
+      "genre": "News & Music",
+      "timeZone": "Asia/Ho_Chi_Minh"
     },
     {
       "id": "54A7B8AD-A0E6-55BE-AE04-298BB18A8462",
@@ -1761,7 +1871,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": null,
-      "genre": "Cải Lương"
+      "genre": "Cải Lương",
+      "timeZone": "Asia/Ho_Chi_Minh"
     },
     {
       "id": "1A135A9B-A591-5DF1-8E6E-C774F9ED7811",
@@ -1777,7 +1888,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": null,
-      "genre": "Pop"
+      "genre": "Pop",
+      "timeZone": "Asia/Ho_Chi_Minh"
     },
     {
       "id": "17732AE6-30C5-5F83-B15E-F100E0979268",
@@ -1791,7 +1903,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": null,
-      "genre": "News"
+      "genre": "News",
+      "timeZone": "Europe/Paris"
     },
     {
       "id": "81FE2ED2-760B-5FB7-A2FB-DCBC4645DB11",
@@ -1807,7 +1920,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "Westminster, CA",
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "America/Los_Angeles"
     },
     {
       "id": "FE349124-B83A-5B57-A1E1-3BB86B5E716D",
@@ -1823,7 +1937,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "Westminster, CA",
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "America/Los_Angeles"
     },
     {
       "id": "7113849B-72C0-546A-8A89-DFA8B1C22E62",
@@ -1837,7 +1952,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "Santa Ana, CA",
-      "genre": "News & Music"
+      "genre": "News & Music",
+      "timeZone": "America/Los_Angeles"
     },
     {
       "id": "97EFA0D7-1E21-5EF4-87AB-A79CC163C2C9",
@@ -1851,7 +1967,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "San Jose, CA",
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "America/Los_Angeles"
     },
     {
       "id": "3BC87565-5A51-509C-9D32-1E1B6302145C",
@@ -1865,7 +1982,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "San Jose, CA",
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "America/Los_Angeles"
     },
     {
       "id": "A621C1C7-84B4-53A3-B296-A82381A3C5FA",
@@ -1879,7 +1997,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "Houston, TX",
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "America/Chicago"
     },
     {
       "id": "656BFEE9-2045-5AB5-A5D6-02CEDD4B36B0",
@@ -1893,7 +2012,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "Houston, TX",
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "America/Chicago"
     },
     {
       "id": "413E6AE1-2E43-5101-BACC-CD71D9750016",
@@ -1907,7 +2027,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "Atlanta, GA",
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "America/New_York"
     },
     {
       "id": "8216B09F-7CE3-558A-9F00-77FCD5999210",
@@ -1921,7 +2042,8 @@
       "language": "vietnamese",
       "artwork": null,
       "city": "Washington, DC",
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "America/New_York"
     },
     {
       "id": "B1204251-DC03-527F-96CA-90956F5221A0",
@@ -1935,7 +2057,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Caribbean Hits"
+      "genre": "Caribbean Hits",
+      "timeZone": "America/St_Lucia"
     },
     {
       "id": "680961AD-941A-59C9-9CC3-7E5F41911DF9",
@@ -1949,7 +2072,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Caribbean Hits"
+      "genre": "Caribbean Hits",
+      "timeZone": "America/St_Lucia"
     },
     {
       "id": "9E69D50D-445F-59BC-BBC2-C6D2447E762C",
@@ -1963,7 +2087,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Hits"
+      "genre": "Hits",
+      "timeZone": "America/St_Lucia"
     },
     {
       "id": "F5172711-4586-5CFA-953B-B091701BAB80",
@@ -1977,7 +2102,8 @@
       "language": null,
       "artwork": null,
       "city": "Dennery",
-      "genre": "Dennery Segment"
+      "genre": "Dennery Segment",
+      "timeZone": "America/St_Lucia"
     },
     {
       "id": "FF51990B-C26B-587A-87E4-B0DFE1A7239F",
@@ -1991,7 +2117,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Kwéyòl & News"
+      "genre": "Kwéyòl & News",
+      "timeZone": "America/St_Lucia"
     },
     {
       "id": "D7056D6F-CA38-58B0-AF39-DA79704958A5",
@@ -2005,7 +2132,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Variety"
+      "genre": "Variety",
+      "timeZone": "America/St_Lucia"
     },
     {
       "id": "A93079C6-92CD-5390-A707-7C6560E74C23",
@@ -2019,7 +2147,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Talk & Music"
+      "genre": "Talk & Music",
+      "timeZone": "America/St_Lucia"
     },
     {
       "id": "577395FB-FFD3-5E44-AF58-C98662FA1B62",
@@ -2033,7 +2162,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Caribbean Hits"
+      "genre": "Caribbean Hits",
+      "timeZone": "America/St_Lucia"
     },
     {
       "id": "86A5F299-A7BA-54F3-B46C-D145D4F51E72",
@@ -2047,7 +2177,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Variety"
+      "genre": "Variety",
+      "timeZone": "America/St_Lucia"
     },
     {
       "id": "7E21A5C8-3BDA-5795-9B8D-A910D0E9AC89",
@@ -2061,7 +2192,8 @@
       "language": null,
       "artwork": null,
       "city": "Soufrière",
-      "genre": "Community"
+      "genre": "Community",
+      "timeZone": "America/St_Lucia"
     },
     {
       "id": "0AD511EC-C815-56E2-9EDB-55724CC61235",
@@ -2075,7 +2207,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Variety"
+      "genre": "Variety",
+      "timeZone": "America/St_Lucia"
     },
     {
       "id": "8D6C9A40-32EB-59CF-93B0-DC73FE973667",
@@ -2091,7 +2224,8 @@
       "language": null,
       "artwork": null,
       "city": "Kingston",
-      "genre": "Reggae & Dancehall"
+      "genre": "Reggae & Dancehall",
+      "timeZone": "America/Jamaica"
     },
     {
       "id": "BF0FAA42-5B8A-5C25-AD63-CDB7DBFE1DAA",
@@ -2107,7 +2241,8 @@
       "language": null,
       "artwork": null,
       "city": "Kingston",
-      "genre": "Dancehall"
+      "genre": "Dancehall",
+      "timeZone": "America/Jamaica"
     },
     {
       "id": "23A3F93F-9792-5BDB-9730-1670DEB0B74B",
@@ -2123,7 +2258,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Reggae & R&B"
+      "genre": "Reggae & R&B",
+      "timeZone": "America/Jamaica"
     },
     {
       "id": "2C12D21D-EA82-5109-9EE8-0AD0E3674E3E",
@@ -2137,7 +2273,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Dancehall & Hip-Hop"
+      "genre": "Dancehall & Hip-Hop",
+      "timeZone": "America/Jamaica"
     },
     {
       "id": "49A5155B-286C-53C9-8699-5F67F7669C79",
@@ -2151,7 +2288,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Reggae & Dancehall"
+      "genre": "Reggae & Dancehall",
+      "timeZone": "America/Jamaica"
     },
     {
       "id": "ADBE36AA-788B-5B10-ABD6-8ED513DF9F89",
@@ -2165,7 +2303,8 @@
       "language": null,
       "artwork": null,
       "city": "Kingston",
-      "genre": "Ska & Roots Reggae"
+      "genre": "Ska & Roots Reggae",
+      "timeZone": "America/Jamaica"
     },
     {
       "id": "E14D689C-C98A-565F-B382-7F993AF28D59",
@@ -2179,7 +2318,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Reggae"
+      "genre": "Reggae",
+      "timeZone": "America/Jamaica"
     },
     {
       "id": "616CC567-4BCF-5E58-9C22-0AB49C7ECC2E",
@@ -2193,7 +2333,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Reggae"
+      "genre": "Reggae",
+      "timeZone": "America/Jamaica"
     },
     {
       "id": "0FF58865-EB01-5E38-AE9A-1285792A3EAA",
@@ -2207,7 +2348,8 @@
       "language": null,
       "artwork": null,
       "city": "Port of Spain",
-      "genre": "Soca & Caribbean Hits"
+      "genre": "Soca & Caribbean Hits",
+      "timeZone": "America/Port_of_Spain"
     },
     {
       "id": "340F6E9A-C9FF-5F96-A0C6-A6FB08FC25D6",
@@ -2221,7 +2363,8 @@
       "language": null,
       "artwork": null,
       "city": "Port of Spain",
-      "genre": "Caribbean Hits"
+      "genre": "Caribbean Hits",
+      "timeZone": "America/Port_of_Spain"
     },
     {
       "id": "06CFA901-EE7D-53B9-B3AB-712D947DD49A",
@@ -2237,7 +2380,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Soca"
+      "genre": "Soca",
+      "timeZone": "America/Port_of_Spain"
     },
     {
       "id": "AC504D46-493B-5CEC-99A2-47FFD5A99BB4",
@@ -2253,7 +2397,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Soca & Hits"
+      "genre": "Soca & Hits",
+      "timeZone": "America/Port_of_Spain"
     },
     {
       "id": "F54FBA7F-01B3-58B8-9B9E-98BD3CB94948",
@@ -2267,7 +2412,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Soca"
+      "genre": "Soca",
+      "timeZone": "America/Port_of_Spain"
     },
     {
       "id": "4D104F8F-AD54-55FB-80BA-26FB80A6E6FD",
@@ -2281,7 +2427,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Oldies & Calypso"
+      "genre": "Oldies & Calypso",
+      "timeZone": "America/Port_of_Spain"
     },
     {
       "id": "F84A75CB-85E7-5313-84E5-01B8195EB8A0",
@@ -2295,7 +2442,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Dancehall & Soca"
+      "genre": "Dancehall & Soca",
+      "timeZone": "America/Port_of_Spain"
     },
     {
       "id": "957A8790-572A-5571-BC70-CB1A58C166FC",
@@ -2309,7 +2457,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Chutney & Indian"
+      "genre": "Chutney & Indian",
+      "timeZone": "America/Port_of_Spain"
     },
     {
       "id": "4424DF75-71E5-5A50-BE35-584B20AFAB1F",
@@ -2323,7 +2472,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Hits"
+      "genre": "Hits",
+      "timeZone": "America/Barbados"
     },
     {
       "id": "BC92E4CB-1A11-5CD4-9E61-0DC3F774567C",
@@ -2337,7 +2487,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "America/Barbados"
     },
     {
       "id": "CEE7A9D5-4894-550A-9190-3841DA155952",
@@ -2351,7 +2502,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Caribbean Hits"
+      "genre": "Caribbean Hits",
+      "timeZone": "America/Grenada"
     },
     {
       "id": "E314402F-3B05-5E5A-B046-864DFBB2FB15",
@@ -2365,7 +2517,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Caribbean Hits"
+      "genre": "Caribbean Hits",
+      "timeZone": "America/Grenada"
     },
     {
       "id": "6BF4383C-CE58-5145-945C-2EF09789C2D2",
@@ -2379,7 +2532,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Caribbean Hits"
+      "genre": "Caribbean Hits",
+      "timeZone": "America/St_Vincent"
     },
     {
       "id": "8AC5482A-A3DF-551F-B2E4-E742537082FD",
@@ -2393,7 +2547,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Soca & Dancehall"
+      "genre": "Soca & Dancehall",
+      "timeZone": "America/St_Vincent"
     },
     {
       "id": "DBD1DC76-8B78-5C5A-9E10-373995807DAF",
@@ -2407,7 +2562,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "National Radio"
+      "genre": "National Radio",
+      "timeZone": "America/St_Vincent"
     },
     {
       "id": "79EAF67D-4F13-5B34-A1F5-4972CFA25CDE",
@@ -2421,7 +2577,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "America/Antigua"
     },
     {
       "id": "2A44EB31-79C1-51E9-94FF-64B79F92C50A",
@@ -2435,7 +2592,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Caribbean Hits"
+      "genre": "Caribbean Hits",
+      "timeZone": "America/Antigua"
     },
     {
       "id": "67A337B8-8828-5B69-895E-5FDA881B9C34",
@@ -2449,7 +2607,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "National Radio"
+      "genre": "National Radio",
+      "timeZone": "America/Dominica"
     },
     {
       "id": "40EB2EA2-59AC-5A71-A4CD-75139B34323E",
@@ -2465,7 +2624,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Bouyon & Hits"
+      "genre": "Bouyon & Hits",
+      "timeZone": "America/Dominica"
     },
     {
       "id": "00EF43F5-AC36-57F9-8DA7-9B1B0BD7A18A",
@@ -2479,7 +2639,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "National Radio"
+      "genre": "National Radio",
+      "timeZone": "America/St_Kitts"
     },
     {
       "id": "896BF2B8-2627-5A2E-A8D7-B509A94206CB",
@@ -2493,7 +2654,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Caribbean Hits"
+      "genre": "Caribbean Hits",
+      "timeZone": "America/St_Kitts"
     },
     {
       "id": "B9C294B1-8087-56AE-80F1-1453058E58A1",
@@ -2507,7 +2669,8 @@
       "language": null,
       "artwork": null,
       "city": "Nassau",
-      "genre": "Hits"
+      "genre": "Hits",
+      "timeZone": "America/Nassau"
     },
     {
       "id": "F7A28BA5-1929-522A-91B5-2260A9BFA15C",
@@ -2521,7 +2684,8 @@
       "language": null,
       "artwork": null,
       "city": "Port-au-Prince",
-      "genre": "News & Konpa"
+      "genre": "News & Konpa",
+      "timeZone": "America/Port-au-Prince"
     },
     {
       "id": "E8AA2CB0-84C0-557F-9733-1E60D944CE65",
@@ -2537,7 +2701,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Konpa & Hits"
+      "genre": "Konpa & Hits",
+      "timeZone": "America/Port-au-Prince"
     },
     {
       "id": "418F9FDA-144A-5823-BCED-E59B10C87F1C",
@@ -2553,7 +2718,8 @@
       "language": null,
       "artwork": null,
       "city": "Port-au-Prince",
-      "genre": "News & Music"
+      "genre": "News & Music",
+      "timeZone": "America/Port-au-Prince"
     },
     {
       "id": "C9120085-F4AD-5AC7-87C9-D75482F3109C",
@@ -2569,7 +2735,8 @@
       "language": null,
       "artwork": null,
       "city": "Port-au-Prince",
-      "genre": "News & Music"
+      "genre": "News & Music",
+      "timeZone": "America/Port-au-Prince"
     },
     {
       "id": "B389B82B-EB7C-5454-8B77-FCDCA98B61EC",
@@ -2583,7 +2750,8 @@
       "language": null,
       "artwork": null,
       "city": "Willemstad",
-      "genre": "Hits"
+      "genre": "Hits",
+      "timeZone": "America/Curacao"
     },
     {
       "id": "3A451EF1-8B68-5A7C-918F-46EFA574DBC2",
@@ -2597,7 +2765,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Antillean Music"
+      "genre": "Antillean Music",
+      "timeZone": "America/Curacao"
     },
     {
       "id": "C7E43B99-767F-533B-90DF-0DF941F45728",
@@ -2611,7 +2780,8 @@
       "language": null,
       "artwork": null,
       "city": "La Habana",
-      "genre": "Classical"
+      "genre": "Classical",
+      "timeZone": "America/Havana"
     },
     {
       "id": "F33C7C52-CF9E-5572-AFAB-F0AF7090C257",
@@ -2625,7 +2795,8 @@
       "language": null,
       "artwork": null,
       "city": "La Habana",
-      "genre": "Cuban Music"
+      "genre": "Cuban Music",
+      "timeZone": "America/Havana"
     },
     {
       "id": "D5BADEF6-5087-5757-B83F-2B2D5A5AA0DC",
@@ -2639,7 +2810,8 @@
       "language": null,
       "artwork": null,
       "city": "Santo Domingo",
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "America/Santo_Domingo"
     },
     {
       "id": "8ADC5A03-B8EA-5F3E-A7BE-D94AFC416EE2",
@@ -2653,7 +2825,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Bachata"
+      "genre": "Bachata",
+      "timeZone": "America/Santo_Domingo"
     },
     {
       "id": "C9B1C887-D13A-5558-8420-EEB70821B1E6",
@@ -2669,7 +2842,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Salsa"
+      "genre": "Salsa",
+      "timeZone": "America/Santo_Domingo"
     },
     {
       "id": "EF0E2899-1E0D-547F-96F4-533D1FAE6B0B",
@@ -2685,7 +2859,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Latin Hits"
+      "genre": "Latin Hits",
+      "timeZone": "America/Santo_Domingo"
     },
     {
       "id": "2CEF0D98-653F-58BA-9461-E5AF4DA710B0",
@@ -2699,7 +2874,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Salsa"
+      "genre": "Salsa",
+      "timeZone": "America/Puerto_Rico"
     },
     {
       "id": "5BB42BAA-D754-5289-B6D2-34DBBD02576C",
@@ -2713,7 +2889,8 @@
       "language": null,
       "artwork": null,
       "city": "San Juan",
-      "genre": "Salsa"
+      "genre": "Salsa",
+      "timeZone": "America/Puerto_Rico"
     },
     {
       "id": "ED9EBE14-57EC-5208-92A7-4E6EBFF76DC6",
@@ -2727,7 +2904,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Classic Hits"
+      "genre": "Classic Hits",
+      "timeZone": "America/Puerto_Rico"
     },
     {
       "id": "7F5EA98C-920E-5857-AC40-07758FB8F575",
@@ -2741,7 +2919,8 @@
       "language": null,
       "artwork": null,
       "city": "San Juan",
-      "genre": "News & Talk"
+      "genre": "News & Talk",
+      "timeZone": "America/Puerto_Rico"
     },
     {
       "id": "C5A03CCA-E189-544E-896B-90E8C899335E",
@@ -2755,7 +2934,8 @@
       "language": null,
       "artwork": null,
       "city": "London",
-      "genre": "Kids Pop & Stories"
+      "genre": "Kids Pop & Stories",
+      "timeZone": "Europe/London"
     },
     {
       "id": "255EA2A2-F47C-57AF-8311-4B8F062FBEF6",
@@ -2769,7 +2949,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Preschool"
+      "genre": "Preschool",
+      "timeZone": "Europe/London"
     },
     {
       "id": "456B23D8-320A-5E93-ABB4-EE629A798AFA",
@@ -2783,7 +2964,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Disney Parks Music"
+      "genre": "Disney Parks Music",
+      "timeZone": null
     },
     {
       "id": "BB0540F9-C499-567A-B7E0-64BC71ABE316",
@@ -2797,7 +2979,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Kids Hits"
+      "genre": "Kids Hits",
+      "timeZone": null
     },
     {
       "id": "00EE826F-B8DD-5C4B-AD08-35070FD14C61",
@@ -2811,7 +2994,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Kids Songs"
+      "genre": "Kids Songs",
+      "timeZone": null
     },
     {
       "id": "F43FA447-C139-5F99-A0F9-29E36D312BB3",
@@ -2825,7 +3009,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Disney Songs"
+      "genre": "Disney Songs",
+      "timeZone": "Europe/Paris"
     },
     {
       "id": "0CA0F371-C49B-53B5-8447-E1852FD99F41",
@@ -2839,7 +3024,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Disney Film Music"
+      "genre": "Disney Film Music",
+      "timeZone": "Europe/Paris"
     },
     {
       "id": "396A0E35-037A-5905-B865-C796C9578D5E",
@@ -2853,7 +3039,8 @@
       "language": null,
       "artwork": null,
       "city": "Buenos Aires",
-      "genre": "Pop en Español"
+      "genre": "Pop en Español",
+      "timeZone": "America/Argentina/Buenos_Aires"
     },
     {
       "id": "6BFB35EE-0F67-5DC9-AA63-07C28967B473",
@@ -2867,7 +3054,8 @@
       "language": null,
       "artwork": null,
       "city": "Ciudad de México",
-      "genre": "Pop en Español"
+      "genre": "Pop en Español",
+      "timeZone": "America/Mexico_City"
     },
     {
       "id": "82A534BF-4637-5FC1-8AB9-15768E247020",
@@ -2881,7 +3069,8 @@
       "language": null,
       "artwork": null,
       "city": "São Paulo",
-      "genre": "Pop Brasileiro"
+      "genre": "Pop Brasileiro",
+      "timeZone": "America/Sao_Paulo"
     },
     {
       "id": "AB611450-314E-5CBE-8A46-99787D51FFC8",
@@ -2895,7 +3084,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Christian Kids"
+      "genre": "Christian Kids",
+      "timeZone": null
     },
     {
       "id": "4C8E49E1-D4F8-5182-A3DA-A9561F54FF3B",
@@ -2909,7 +3099,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Christian Kids"
+      "genre": "Christian Kids",
+      "timeZone": null
     },
     {
       "id": "C144F878-9452-5188-9516-EE2D3898EE8D",
@@ -2923,7 +3114,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Movie Soundtracks"
+      "genre": "Movie Soundtracks",
+      "timeZone": null
     },
     {
       "id": "43BC6DDF-325E-504D-8D93-B5511BF18025",
@@ -2937,7 +3129,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Halloween Songs"
+      "genre": "Halloween Songs",
+      "timeZone": null
     },
     {
       "id": "8C0DEF77-C1CD-504A-BCE0-BE1899EBBBE3",
@@ -2951,7 +3144,8 @@
       "language": null,
       "artwork": null,
       "city": null,
-      "genre": "Disney Parks Music"
+      "genre": "Disney Parks Music",
+      "timeZone": null
     }
   ]
 }
