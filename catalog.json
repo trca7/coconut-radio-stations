@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 2026101313,
+  "revision": 2026102615,
   "myStationID": "2C424408-0836-55B4-AF41-90E65BC4A09F",
   "categories": [
     {
@@ -14,6 +14,14 @@
     {
       "id": "new_orleans",
       "title": "New Orleans & Jazz",
+      "folder": null,
+      "group": null,
+      "default": true,
+      "languages": []
+    },
+    {
+      "id": "washington_dc",
+      "title": "Washington, DC",
       "folder": null,
       "group": null,
       "default": true,
@@ -2156,7 +2164,8 @@
       "name": "Viet Washington DC",
       "url": "http://varadio.serverroom.net:7968/",
       "categories": [
-        "vietnamese_us"
+        "vietnamese_us",
+        "washington_dc"
       ],
       "tags": [],
       "countryCode": "US",
@@ -3339,6 +3348,225 @@
       "city": null,
       "genre": "Disney Parks Music",
       "timeZone": null,
+      "xmplaylistChannel": null
+    },
+    {
+      "id": "11C28F97-0177-47D3-BF88-EB24B492C34F",
+      "name": "WAMU 88.5",
+      "url": "https://wamu.cdnstream1.com/wamu.mp3",
+      "categories": [
+        "washington_dc",
+        "news",
+        "public_college"
+      ],
+      "tags": [],
+      "countryCode": "US",
+      "language": "english",
+      "artwork": null,
+      "city": "Washington, DC",
+      "genre": "Public Radio",
+      "timeZone": "America/New_York",
+      "xmplaylistChannel": null
+    },
+    {
+      "id": "962263BC-0601-11E8-AE97-52543BE04C81",
+      "name": "C-SPAN Radio",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CSPANRADIO.mp3",
+      "categories": [
+        "washington_dc",
+        "news"
+      ],
+      "tags": [],
+      "countryCode": "US",
+      "language": "english",
+      "artwork": null,
+      "city": "Washington, DC",
+      "genre": "News & Talk",
+      "timeZone": "America/New_York",
+      "xmplaylistChannel": null
+    },
+    {
+      "id": "2748845D-79FA-414E-A78F-A8FC2093AE20",
+      "name": "WTOP 103.5",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/WTOPFM.mp3",
+      "categories": [
+        "washington_dc",
+        "news"
+      ],
+      "tags": [],
+      "countryCode": "US",
+      "language": "english",
+      "artwork": null,
+      "city": "Washington, DC",
+      "genre": "News & Talk",
+      "timeZone": "America/New_York",
+      "xmplaylistChannel": null
+    },
+    {
+      "id": "C4346A0A-6BEB-11EA-B1CF-52543BE04C81",
+      "name": "Federal News Network",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/WFEDAM.mp3",
+      "categories": [
+        "washington_dc"
+      ],
+      "tags": [],
+      "countryCode": "US",
+      "language": "english",
+      "artwork": null,
+      "city": "Washington, DC",
+      "genre": "News & Talk",
+      "timeZone": "America/New_York",
+      "xmplaylistChannel": null
+    },
+    {
+      "id": "06BA49E7-98ED-40AB-894B-C286BD198735",
+      "name": "WETA Classical 90.9",
+      "url": "https://weta.streamguys1.com/wetaclassical-icy",
+      "categories": [
+        "washington_dc"
+      ],
+      "tags": [],
+      "countryCode": "US",
+      "language": "english",
+      "artwork": null,
+      "city": "Washington, DC",
+      "genre": "Classical",
+      "timeZone": "America/New_York",
+      "xmplaylistChannel": null
+    },
+    {
+      "id": "9DA7C1A1-B791-5177-9F1D-CC3AE9D35FB2",
+      "name": "WPFW 89.3",
+      "url": "https://streams.pacifica.org:9000/wpfw_128",
+      "categories": [
+        "washington_dc",
+        "new_orleans",
+        "public_college"
+      ],
+      "tags": [],
+      "countryCode": "US",
+      "language": "english",
+      "artwork": null,
+      "city": "Washington, DC",
+      "genre": "Jazz",
+      "timeZone": "America/New_York",
+      "xmplaylistChannel": null
+    },
+    {
+      "id": "AE79AE30-7BD3-46C9-ACB0-E870B838D165",
+      "name": "WHUR 96.3",
+      "url": "https://futuri-das.cdnstream1.com/7167_48k.aac",
+      "categories": [
+        "washington_dc",
+        "public_college"
+      ],
+      "tags": [],
+      "countryCode": "US",
+      "language": "english",
+      "artwork": null,
+      "city": "Washington, DC",
+      "genre": "R&B",
+      "timeZone": "America/New_York",
+      "xmplaylistChannel": null
+    },
+    {
+      "id": "96465F79-0601-11E8-AE97-52543BE04C81",
+      "name": "WHUR World",
+      "url": "http://whurhd2.streamon.fm:8000/WHURHD2-48k.aac",
+      "categories": [
+        "washington_dc",
+        "world_music"
+      ],
+      "tags": [],
+      "countryCode": "US",
+      "language": "english",
+      "artwork": null,
+      "city": "Washington, DC",
+      "genre": "World",
+      "timeZone": "America/New_York",
+      "xmplaylistChannel": null
+    },
+    {
+      "id": "96466129-0601-11E8-AE97-52543BE04C81",
+      "name": "DC Radio",
+      "url": "http://whurhd4.streamon.fm:8000/whurhd4-48k.aac",
+      "categories": [
+        "washington_dc"
+      ],
+      "tags": [],
+      "countryCode": "US",
+      "language": "english",
+      "artwork": null,
+      "city": "Washington, DC",
+      "genre": "Variety",
+      "timeZone": "America/New_York",
+      "xmplaylistChannel": null
+    },
+    {
+      "id": "852D07D8-A6D1-4200-A62D-4C91A26E524B",
+      "name": "Bluegrass Country",
+      "url": "https://ice24.securenetsystems.net/WAMU",
+      "categories": [
+        "washington_dc",
+        "classic_country"
+      ],
+      "tags": [],
+      "countryCode": "US",
+      "language": "english",
+      "artwork": null,
+      "city": "Washington, DC",
+      "genre": "Bluegrass",
+      "timeZone": "America/New_York",
+      "xmplaylistChannel": null
+    },
+    {
+      "id": "7ED0D055-8856-40DA-B747-5B830523083D",
+      "name": "WGTB Georgetown Radio",
+      "url": "https://s4.radio.co/sbeba14c92/listen",
+      "categories": [
+        "washington_dc",
+        "public_college"
+      ],
+      "tags": [],
+      "countryCode": "US",
+      "language": "english",
+      "artwork": null,
+      "city": "Washington, DC",
+      "genre": "College",
+      "timeZone": "America/New_York",
+      "xmplaylistChannel": null
+    },
+    {
+      "id": "87717347-A9C7-44D1-BE58-C8471DA11198",
+      "name": "WMUC 90.5",
+      "url": "http://wmuc.umd.edu:8000/wmuc-hq",
+      "categories": [
+        "washington_dc",
+        "public_college"
+      ],
+      "tags": [],
+      "countryCode": "US",
+      "language": "english",
+      "artwork": null,
+      "city": "College Park, MD",
+      "genre": "College",
+      "timeZone": "America/New_York",
+      "xmplaylistChannel": null
+    },
+    {
+      "id": "A678458C-07C8-4504-9372-1213C1BC55FE",
+      "name": "Takoma Radio 94.3",
+      "url": "https://wowd.broadcasttool.stream/stream",
+      "categories": [
+        "washington_dc"
+      ],
+      "tags": [],
+      "countryCode": "US",
+      "language": "english",
+      "artwork": null,
+      "city": "Takoma Park, MD",
+      "genre": "Community",
+      "timeZone": "America/New_York",
       "xmplaylistChannel": null
     }
   ]
